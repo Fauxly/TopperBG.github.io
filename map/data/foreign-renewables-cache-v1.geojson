@@ -1,7 +1,7 @@
 {
   "type": "FeatureCollection",
   "schema": "bgwf-foreign-renewables-cache-v1",
-  "generatedAt": "2026-12-28T12:36:29Z",
+  "generatedAt": "2026-12-30T13:12:06Z",
   "scope": {
     "countries": [
       "RO",
@@ -34,6 +34,14 @@
         "curated": 3,
         "published": 4
       },
+      "RO": {
+        "country": "Румъния",
+        "ok": true,
+        "source": "geofabrik",
+        "discovered": 902,
+        "curated": 6,
+        "published": 150
+      },
       "GR": {
         "country": "Гърция",
         "ok": true,
@@ -41,14 +49,6 @@
         "discovered": 350,
         "curated": 5,
         "published": 65
-      },
-      "TR": {
-        "country": "Турция",
-        "ok": true,
-        "source": "geofabrik",
-        "discovered": 1481,
-        "curated": 6,
-        "published": 355
       },
       "RS": {
         "country": "Сърбия",
@@ -58,13 +58,13 @@
         "curated": 6,
         "published": 34
       },
-      "RO": {
-        "country": "Румъния",
+      "TR": {
+        "country": "Турция",
         "ok": true,
         "source": "geofabrik",
-        "discovered": 902,
+        "discovered": 1481,
         "curated": 6,
-        "published": 150
+        "published": 355
       }
     }
   },
